@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# Neo4j local data
+data/
+
+# Generated / outputs
+graph_visualization.html
+consolidated_objects.json
+
+# OS files
+.DS_Store
